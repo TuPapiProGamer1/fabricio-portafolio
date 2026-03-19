@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fabricio A. Zeballos – Portafolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body id="top">
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">FZ</div>
+        <strong>Fabricio Andrés Zeballos Leigue</strong>
+      </div>
+
+      <nav class="nav-links" aria-label="Principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#educacion">Educación</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="row header-controls">
+        <!-- Toggle tonalidad (Uiverse) -->
+        <div class="toggle-switch" title="Cambiar tonalidad">
+          <label class="switch-label">
+            <input type="checkbox" class="checkbox" id="toneToggle" aria-label="Cambiar tonalidad" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <button class="btn menu-toggle" id="menuBtn" aria-label="Abrir menú">Menú</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- Hero -->
+    <section class="hero reveal">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge pill">Ingeniería de Sistemas · Redes · Edición & Diagramación</span>
+          <h1 class="title">Hola, soy Fabricio.<br />Construyo experiencias digitales limpias y útiles.</h1>
+          <p class="subtitle">
+            Estudiante de Ingeniería de Sistemas con
+            <strong>experiencia en diagramación y revisión editorial</strong>,
+            <strong>auxiliar de investigación en la UPDS y cofundador</strong>
+            de la editorial web Letra Maestra, donde edito y diagramo contenido digital;
+            con nociones de <strong>programación en PHP y C#</strong> y uso de
+            <strong>Cisco Packet Tracer</strong>.
+          </p>
+
+          <div class="cta">
+            <a class="btn" href="#proyectos">Ver proyectos</a>
+            <a class="btn ghost" href="#contacto">Contactar</a>
+          </div>
+        </div>
+        <div class="photo" aria-label="Foto de perfil">
+          <img src="imagenes/yo.jpg" alt="Fabricio Andrés Zeballos Leigue">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre-mi" class="container reveal">
+      <h2 class="section-title">Sobre mí</h2>
+      <div class="card">
+        <p>
+          Soy estudiante de Ingeniería de Sistemas con enfoque en calidad,
+          claridad y buenas prácticas. He trabajado en la
+          <strong>diagramación de libros académicos</strong> y la
+          <strong>optimización de procesos editoriales</strong>. Me interesan
+          los sistemas web limpios, accesibles y mantenibles.
+        </p>
+      </div>
+    </section>
+
+    <!-- Experiencia -->
+    <section id="experiencia" class="container reveal">
+      <h2 class="section-title">Experiencia</h2>
+      <div class="timeline">
+        <article class="item">
+          <div class="meta">Sep 2024 – Actualidad · UPDS</div>
+          <div class="role">Auxiliar de Investigación</div>
+          <p>
+          Diagramación completa de libros académicos y revisión de contenido.<br>
+          Optimización del flujo de recepción y preparación de materiales para publicación.<br>
+          Revisión sistemática que redujo errores de formato y mejoró la calidad visual.<br>
+          Coordinación con investigadores y equipo editorial para cumplir objetivos de publicación.
+          </p>
+
+        </article>
+        <article class="item">
+          <div class="meta">Jun 2025 – Actualidad · Letra Maestra</div>
+          <div class="role">Cofundador y Editor</div>
+          <p>
+            Edición y maquetación de contenidos digitales para investigación y difusión académica.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Educación -->
+    <section id="educacion" class="container reveal">
+      <h2 class="section-title">Educación</h2>
+      <div class="card">
+        <strong>Ingeniería de Sistemas</strong>
+        <div class="note">Universidad Privada Domingo Savio (UPDS)</div>
+        <div class="note">Feb 2023 – Actualidad</div>
+      </div>
+    </section>
+
+    <!-- Proyectos (flip cards) -->
+<section id="proyectos" class="container reveal">
+  <h2 class="section-title">Proyectos</h2>
+  <p class="section-sub">Selección reciente — pasa el cursor o toca para ver detalles.</p>
+
+  <div class="projects-grid">
+    <!-- 1) Proyecto Editorial – Servicios Editoriales con Letra Maestra -->
+    <article class="project">
+      <div class="flip-card theme-editorial" tabindex="0" aria-label="Proyecto: Servicios Editoriales con Letra Maestra">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <p class="flip-title">Proyecto Editorial</p>
+            <p>Servicios editoriales con Letra Maestra</p>
+            <ul class="tags">
+              <li>Diagramación</li><li>UX Lectura</li><li>Accesibilidad</li>
+            </ul>
+          </div>
+          <div class="flip-card-back">
+            <p class="flip-title">Edición & Maquetación</p>
+            <p>Diseño de plantillas, estilos tipográficos, flujo editorial y control de calidad para publicaciones académicas.</p>
+            <div class="actions">
+              <a class="btn ghost" href="#" target="_blank" rel="noreferrer">Demo</a>
+              <a class="btn" href="#" target="_blank" rel="noreferrer">Repo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 2) Redes II – Conexión Central ↔ Sucursal -->
+    <article class="project">
+      <div class="flip-card theme-net" tabindex="0" aria-label="Proyecto: Redes II Conexión Central y Sucursal">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <p class="flip-title">Redes II</p>
+            <p>Conexión entre 2 sedes (Central y Sucursal)</p>
+            <ul class="tags">
+              <li>Routing</li><li>VLAN</li><li>WAN</li>
+            </ul>
+          </div>
+          <div class="flip-card-back">
+            <p class="flip-title">Topología & Enrutamiento</p>
+            <p>Segmentación por VLAN, enlaces troncales, direccionamiento IP y routing entre sedes con pruebas de conectividad.</p>
+            <div class="actions">
+              <a class="btn ghost" href="#" target="_blank" rel="noreferrer">Demo</a>
+              <a class="btn" href="#" target="_blank" rel="noreferrer">Repo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 3) Instituto Cruceño de Estadística – Depuración y Presentación de Datos -->
+    <article class="project">
+      <div class="flip-card theme-data" tabindex="0" aria-label="Proyecto: Instituto Cruceño de Estadística - Depuración de datos">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <p class="flip-title">I.C.E.</p>
+            <p>Depuración y presentación de datos</p>
+            <ul class="tags">
+              <li>ETL</li><li>Normalización</li><li>Reporte</li>
+            </ul>
+          </div>
+          <div class="flip-card-back">
+            <p class="flip-title">Calidad de Datos</p>
+            <p>Limpieza, validación y formateo de datasets; dashboards/tablones con métricas e indicadores para mejor lectura.</p>
+            <div class="actions">
+              <a class="btn ghost" href="#" target="_blank" rel="noreferrer">Demo</a>
+              <a class="btn" href="#" target="_blank" rel="noreferrer">Repo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+<!-- Prácticas de la materia -->
+<section id="practicas" class="container reveal">
+  <h2 class="section-title">Prácticas – Diseño Web I</h2>
+  <p class="section-sub">Ejercicios de clase integrados al portafolio: HTML puro, CSS, frames y tablas.</p>
+
+  <div class="lab-grid">
+    <!-- 1: HTML puro -->
+    <article class="lab-card">
+      <h3>HTML Puro</h3>
+      <p>Estructura sin estilos para mostrar la diferencia antes/después.</p>
+      <div class="row">
+        <a class="btn" href="https://actividad1ds.netlify.app/" target="_blank" rel="noreferrer">Abrir</a>
+        <button class="btn ghost demo-inframe" data-demo="https://actividad1ds.netlify.app/">Previsualizar</button>
+      </div>
+    </article>
+
+    <!-- 2: HTML + CSS -->
+    <article class="lab-card">
+      <h3>HTML + CSS</h3>
+      <p>Versión estilizada (colores, tipografía, responsividad, fondo con overlay).</p>
+      <div class="row">
+        <a class="btn" href="https://actividad4webdesing.netlify.app/" target="_blank" rel="noreferrer">Abrir</a>
+        <button class="btn ghost demo-inframe" data-demo="https://actividad4webdesing.netlify.app/">Previsualizar</button>
+      </div>
+    </article>
+
+    <!-- 3: Frames A|B|C -->
+    <article class="lab-card">
+      <h3>Frames – Valoración</h3>
+      <p>Distribución A (arriba) / B (izq) / C (der) con navegación por targets.</p>
+      <div class="row">
+        <a class="btn" href="https://valoracion2dw.netlify.app/" target="_blank" rel="noreferrer">Abrir</a>
+        <button class="btn ghost demo-inframe" data-demo="https://valoracion2dw.netlify.app/">Previsualizar</button>
+      </div>
+    </article>
+
+    <!-- 4: Tablas P144 -->
+    <article class="lab-card">
+      <h3>Proyecto ICE - Instituto Cruceño de Estadística</h3>
+      <p>Tablas limpias y uniformes (opción de porcentajes/visualización).</p>
+      <div class="row">
+        <a class="btn" href="https://www.facebook.com/photo/?fbid=1370546628103631&set=a.501206058371030" target="_blank" rel="noreferrer">Abrir</a>
+        <button class="btn ghost demo-inframe" data-demo="https://www.facebook.com/photo/?fbid=1370546628103631&set=a.501206058371030">Previsualizar</button>
+      </div>
+    </article>
+  </div>
+
+  <!-- Visor embebido -->
+  <div class="card lab-preview">
+    <div class="row" style="justify-content:space-between; align-items:center">
+      <strong>Vista previa</strong>
+      <button class="btn ghost" id="closePreview">Cerrar</button>
+    </div>
+    <iframe id="labFrame" title="Vista previa de prácticas" loading="lazy"></iframe>
+  </div>
+</section>
+
+
+    <!-- Contacto -->
+    <section id="contacto" class="container reveal">
+      <h2 class="section-title">Contacto</h2>
+      <div class="card contact-card">
+        <div>
+          <p>📍 Santa Cruz, Bolivia</p>
+          <p>📧 <a href="mailto:fabrizzio.andrews@gmail.com">fabrizzio.andrews@gmail.com</a></p>
+          <p>📱 <a href="tel:+59171034702">+591 71034702</a></p>
+          <div class="row" style="gap:10px; margin-top:8px; flex-wrap:wrap">
+           <button class="btn ghost" id="copyMail">Copiar correo</button>
+
+          <!-- Ver CV (abre en una pestaña nueva) -->
+          <a class="btn" target="_blank" rel="noopener"
+            href="cv/cvfabricio.pdf">Ver CV</a>
+
+          <!-- Descargar CV (fuerza descarga con nombre personalizado) -->
+          <a class="btn ghost"
+            href="cv/cvfabricifo.pdf"
+            download="Fabricio_Zeballos_CV.pdf">Descargar CV</a>
+
+          <a class="btn ghost" target="_blank" rel="noreferrer"
+            href="https://www.linkedin.com/in/fabricio-andres-zl">LinkedIn</a>
+        </div>
+        <form id="contactForm" class="card form-card">
+          <h3 style="margin:0 0 8px">Envíame un mensaje</h3>
+          <div class="row form-row">
+            <input id="nombre" name="nombre" required placeholder="Tu nombre" />
+            <input id="email" name="email" type="email" required placeholder="Tu email" />
+            <input id="numero" name="numero" type="number" required placeholder="Número de teléfono"/>
+          </div>
+          <textarea id="msg" name="msg" rows="4" required placeholder="Cuéntame tu idea…"></textarea>
+          <div class="row" style="justify-content:space-between; margin-top:10px">
+            <button class="btn" type="submit">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="sep"></div>
+      <div class="row" style="justify-content:space-between; align-items:center">
+        <span>© <span id="year"></span> Fabricio Andrés Zeballos Leigue - Todos los derechos reservados</span>
+        <a class="note" href="#top">Volver arriba</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
